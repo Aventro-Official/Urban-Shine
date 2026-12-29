@@ -64,7 +64,7 @@ const assetKey=(bucket:string,path:string)=>bucket+":"+path;
 const storage={
   from:(bucket:string)=>({
     upload:async(path:string,file:Blob,_opts?:any)=>{
-      try {const data=await new Promise<string>((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(String(reader.result));reader.onerror=()=>reject(reader.error);reader.readAsDataURL(file);}); await put("_assets",{id:assetKey(bucket,path),data});return {data:{path},error:null};}
+      try {const data=await new Promise<string>((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(String(reader.result));reader.onerror=()=>reject(reader.error);reader.readAsDataURL(file);}); await put("_assets",{id:assetKey(bucket,path),data});localStorage.setItem("us_asset_"+assetKey(bucket,path),data);return {data:{path},error:null};}
       catch(error:any){return {data:null,error:{message:error?.message||"File save failed"}};}
     },
     getPublicUrl:(path:string)=>({data:{publicUrl:localStorage.getItem("us_asset_"+assetKey(bucket,path))||""}}),
