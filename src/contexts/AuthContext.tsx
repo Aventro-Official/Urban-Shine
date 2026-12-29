@@ -1,6 +1,7 @@
 import { createContext, useContext, useEffect, useState, ReactNode } from "react";
-import { supabase } from "@/integrations/supabase/client";
-import type { User, Session } from "@supabase/supabase-js";
+import { supabase } from "@/integrations/local/client";
+type User = { id: string; email?: string };
+type Session = { access_token: string; user: User };
 
 interface AuthContextType {
   user: User | null;
