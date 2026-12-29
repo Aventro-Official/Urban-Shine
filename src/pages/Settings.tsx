@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useState } from "react";
-import { ArrowDown, ArrowLeft, ArrowUp, Check, CreditCard, LayoutGrid, Leaf, Plus, Save, Settings as SettingsIcon, Shield, ShoppingCart, Sparkles, Star, Store, Trash2, Truck } from "lucide-react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { ArrowDown, ArrowLeft, ArrowUp, Check, CreditCard, Download, LayoutGrid, Leaf, Plus, Save, Settings as SettingsIcon, Shield, ShoppingCart, Sparkles, Star, Store, Trash2, Truck, Upload } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
@@ -15,6 +15,7 @@ import { useAuth } from "@/contexts/AuthContext";
 import { DEFAULT_STORE_SETTINGS, useSaveStoreSettings, useStoreSettings, type StoreBenefit, type StoreCategory, type StoreSettings, type StoreWhyUs } from "@/hooks/useStoreSettings";
 import { useStoreProducts, type StoreProduct } from "@/hooks/useStoreProducts";
 import { getProductImage } from "@/data/productImages";
+import { downloadLocalBackup, importLocalBackup } from "@/lib/localBackup";
 
 type CategoryDraft = StoreCategory & { id: string };
 type BenefitDraft = StoreBenefit & { id: string };
@@ -49,6 +50,8 @@ const Settings = () => {
   const [categories, setCategories] = useState<CategoryDraft[]>(cloneCategories(DEFAULT_STORE_SETTINGS.categories));
   const [benefits, setBenefits] = useState<BenefitDraft[]>(cloneBenefits(DEFAULT_STORE_SETTINGS.benefits));
   const [whyUs, setWhyUs] = useState<WhyUsDraft[]>(cloneWhyUs(DEFAULT_STORE_SETTINGS.whyUs));
+  const backupInputRef = useRef<HTMLInputElement>(null);
+  const [backupBusy, setBackupBusy] = useState(false);
 
   useEffect(() => { if (!data) return; setForm(data); setFeatured([...data.featuredSlugs]); setCategories(cloneCategories(data.categories)); setBenefits(cloneBenefits(data.benefits)); setWhyUs(cloneWhyUs(data.whyUs)); }, [data]);
   useEffect(() => { if (!authLoading && !user) navigate("/login", { replace: true }); }, [authLoading, user, navigate]);
@@ -108,6 +111,14 @@ const Settings = () => {
 
       <TabsContent value="why" className="mt-5"><Card><CardHeader className="border-b bg-gradient-to-r from-green-50 to-white"><div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between"><div><CardTitle className="flex items-center gap-3"><span className="rounded-xl bg-green-100 p-2 text-green-700"><Check className="h-5 w-5" /></span>Why Choose Us</CardTitle><p className="mt-1 text-sm text-slate-500">Control the trust-building cards on the homepage.</p></div><Button onClick={addWhy} className="gap-2"><Plus className="h-4 w-4" />Add Reason</Button></div></CardHeader><CardContent className="space-y-4 p-5 sm:p-6">{whyUs.map((item, index) => { const Icon = whyIcon(item.icon); return <div key={item.id} className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><div className="grid gap-4 lg:grid-cols-[70px_1fr_1fr]"><div className={`flex h-16 w-16 items-center justify-center rounded-2xl border ${themeClass(item.theme)}`}><Icon className="h-6 w-6" /></div><div className="space-y-4"><div className="grid gap-4 sm:grid-cols-2"><SelectField label="Icon" value={item.icon} onChange={(value) => updateWhy(item.id, { icon: value as StoreWhyUs["icon"] })} options={whyIcons} labels={whyLabels} /><SelectField label="Theme" value={item.theme} onChange={(value) => updateWhy(item.id, { theme: value as StoreWhyUs["theme"] })} options={whyThemes} labels={themeLabels} /></div><Field label="Title" value={item.title} onChange={(value) => updateWhy(item.id, { title: value })} /></div><div className="space-y-3"><div className="space-y-2"><Label>Description</Label><Textarea value={item.description} onChange={(e) => updateWhy(item.id, { description: e.target.value })} className="min-h-24" /></div><div className="flex justify-end gap-1"><Button variant="ghost" size="icon" disabled={index === 0} onClick={() => setWhyUs((current) => move(current, index, -1))}><ArrowUp className="h-4 w-4" /></Button><Button variant="ghost" size="icon" disabled={index === whyUs.length - 1} onClick={() => setWhyUs((current) => move(current, index, 1))}><ArrowDown className="h-4 w-4" /></Button><Button variant="ghost" size="icon" onClick={() => setWhyUs((current) => current.filter((value) => value.id !== item.id))}><Trash2 className="h-4 w-4 text-red-500" /></Button></div></div></div></div>; })}</CardContent></Card></TabsContent>
     </Tabs>
+    <Card className="border-slate-200">
+      <CardHeader><CardTitle>Local Data Backup</CardTitle><p className="text-sm text-slate-500">Export or restore your business records and uploaded images. Keep backup files somewhere safe.</p></CardHeader>
+      <CardContent className="flex flex-col gap-3 sm:flex-row">
+        <Button variant="outline" disabled={backupBusy} onClick={async()=>{try{setBackupBusy(true);await downloadLocalBackup();toast.success("Local backup downloaded");}catch(error:any){toast.error(error?.message||"Backup failed");}finally{setBackupBusy(false);}}} className="gap-2"><Download className="h-4 w-4" />Download Backup</Button>
+        <input ref={backupInputRef} type="file" accept="application/json,.json" className="hidden" onChange={async(event)=>{const file=event.target.files?.[0];if(!file)return;try{setBackupBusy(true);await importLocalBackup(file);toast.success("Backup restored. Reloading the app…");window.setTimeout(()=>window.location.reload(),700);}catch(error:any){toast.error(error?.message||"Restore failed");}finally{setBackupBusy(false);event.target.value="";}}} />
+        <Button variant="outline" disabled={backupBusy} onClick={()=>backupInputRef.current?.click()} className="gap-2"><Upload className="h-4 w-4" />Restore Backup</Button>
+      </CardContent>
+    </Card>
     <div className="sticky bottom-4 z-20 flex flex-col gap-3 rounded-2xl border border-slate-200 bg-white/95 p-4 shadow-xl backdrop-blur sm:flex-row sm:items-center sm:justify-between"><div><p className="font-bold text-slate-800">Ready to publish your changes?</p><p className="text-xs text-slate-500">Save once and the storefront will use the latest settings.</p></div><Button onClick={save} disabled={saveSettings.isPending} className="gap-2 bg-blue-600 px-6 hover:bg-blue-700"><Save className="h-4 w-4" />{saveSettings.isPending ? "Saving…" : "Save Store Changes"}</Button></div>
   </div></main><Footer /></div>;
 };
