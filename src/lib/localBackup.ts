@@ -1,25 +1,45 @@
 import { localDatabase } from "@/integrations/local/client";
 
-/** Download a complete local data backup as JSON. */
+const BACKUP_TABLES = ["chemical_prices","customers","formulations","invoices","orders","packing_materials","product_prices","settings","store_products","_assets"];
+
+/** Download local business data and uploaded assets as one JSON backup. */
 export async function downloadLocalBackup() {
-  const data = await localDatabase.exportAll();
-  const blob = new Blob([JSON.stringify({ app: "Urban-Shine", version: 1, exportedAt: new Date().toISOString(), tables: data }, null, 2)], { type: "application/json" });
+  const tables = await localDatabase.exportAll();
+  const blob = new Blob([JSON.stringify({
+    app: "Urban-Shine",
+    version: 2,
+    exportedAt: new Date().toISOString(),
+    tables,
+  }, null, 2)], { type: "application/json" });
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
   a.download = `urban-shine-backup-${new Date().toISOString().slice(0,10)}.json`;
   a.click();
-  URL.revokeObjectURL(url);
+  window.setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-/** Import a previously exported JSON backup into the local database. */
+/** Validate a backup before replacing local records and assets. */
 export async function importLocalBackup(file: File) {
   const parsed = JSON.parse(await file.text());
-  if (parsed?.app !== "Urban-Shine" || !parsed.tables || typeof parsed.tables !== "object") {
+  if (parsed?.app !== "Urban-Shine" || ![1,2].includes(parsed.version) || !parsed.tables || typeof parsed.tables !== "object" || Array.isArray(parsed.tables)) {
     throw new Error("This is not a valid Urban-Shine backup file.");
   }
-  for (const [table, rows] of Object.entries(parsed.tables)) {
-    if (!Array.isArray(rows)) throw new Error(`Invalid data for table: ${table}`);
-    await localDatabase.importTable(table, rows as Record<string, any>[]);
+  const tables = parsed.tables as Record<string, unknown>;
+  for (const table of Object.keys(tables)) {
+    if (!BACKUP_TABLES.includes(table)) throw new Error(`Unsupported table in backup: ${table}`);
+    if (!Array.isArray(tables[table])) throw new Error(`Invalid data for table: ${table}`);
+    for (const row of tables[table] as any[]) {
+      if (!row || typeof row !== "object" || Array.isArray(row) || typeof row.id !== "string") {
+        throw new Error(`Invalid record in table: ${table}`);
+      }
+    }
+  }
+  // Replace each included table, rather than merging and leaving stale records.
+  for (const table of BACKUP_TABLES) {
+    if (table === "_assets" && parsed.version === 1) continue;
+    if (Object.prototype.hasOwnProperty.call(tables, table)) {
+      await localDatabase.importTable(table, tables[table] as Record<string, any>[]);
+    }
   }
 }
