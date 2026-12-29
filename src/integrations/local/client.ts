@@ -88,4 +88,15 @@ const auth={
 };
 export const supabase:any={from:(table:string)=>new Query(table),storage,auth};
 export const configureLocalAdmin=(email:string,password:string)=>{localStorage.setItem("us_local_admin",JSON.stringify({email,password}));};
-export const localDatabase={exportAll:async()=>{const out:Record<string,Row[]>={};for(const table of TABLES.filter(t=>!t.startsWith("_")))out[table]=await all(table);return out;},importTable:async(table:string,rows:Row[])=>{for(const row of rows)await put(table,row);}};
+const DATA_TABLES = TABLES.filter((table) => !table.startsWith("_"));
+export const localDatabase={
+  exportAll:async()=>{const out:Record<string,Row[]>={};for(const table of DATA_TABLES)out[table]=await all(table);out._assets=await all("_assets");return out;},
+  importTable:async(table:string,rows:Row[])=>{
+    if(!DATA_TABLES.includes(table) && table !== "_assets") throw new Error(`Unsupported backup table: ${table}`);
+    if(!Array.isArray(rows)) throw new Error(`Invalid rows for table: ${table}`);
+    const db=await openDb();
+    await new Promise<void>((resolve,reject)=>{const tx=db.transaction(table,"readwrite");tx.objectStore(table).clear();tx.oncomplete=()=>resolve();tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error);});
+    for(const row of rows){if(!row || typeof row!=="object" || Array.isArray(row) || !row.id) throw new Error(`Invalid row in table: ${table}`);await put(table,row);}
+    if(table==="_assets") for(const row of rows){if(typeof row.data==="string") localStorage.setItem("us_asset_"+row.id,row.data);}
+  }
+};
