@@ -1,0 +1,1768 @@
+{
+  "app": "Urban-Shine",
+  "version": 2,
+  "exportedAt": "2026-12-29T17:42:32.232273+00:00",
+  "tables": {
+    "product_prices": [
+      {
+        "id": "fad8f53a-28f3-4e7b-9948-4316f9d5133e",
+        "product": "Acid",
+        "uom": "1 Ltr",
+        "minimum_order": null,
+        "retail_price": 50,
+        "bulk_price_5ltr": 200,
+        "bulk_price_100gms": null,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "32919ef1-1c8a-43e7-a709-a3bed02a4cb9",
+        "product": "Copper Cleaning",
+        "uom": "1 Ltr",
+        "minimum_order": null,
+        "retail_price": 200,
+        "bulk_price_5ltr": 900,
+        "bulk_price_100gms": null,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "bd3aea15-fd47-43df-aeff-eb6a071d1ca0",
+        "product": "Copper Cleaning",
+        "uom": "500 ML",
+        "minimum_order": null,
+        "retail_price": 100,
+        "bulk_price_5ltr": 900,
+        "bulk_price_100gms": null,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "a1314174-6830-4f44-9306-422fba2f4968",
+        "product": "Detergent Powder",
+        "uom": "1 Kg",
+        "minimum_order": null,
+        "retail_price": 150,
+        "bulk_price_5ltr": 650,
+        "bulk_price_100gms": null,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "ca2c011a-3c93-497d-8eff-fdb02b99959e",
+        "product": "Dish Wash",
+        "uom": "500 ML",
+        "minimum_order": null,
+        "retail_price": 100,
+        "bulk_price_5ltr": 900,
+        "bulk_price_100gms": null,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "eeb80543-431e-4168-8ec7-bfd09494f37f",
+        "product": "Dish Wash",
+        "uom": "1 Ltr",
+        "minimum_order": null,
+        "retail_price": 200,
+        "bulk_price_5ltr": 900,
+        "bulk_price_100gms": null,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "34961b71-762a-4163-9d70-acd480798bb5",
+        "product": "Floor Cleaning",
+        "uom": "1 Ltr",
+        "minimum_order": null,
+        "retail_price": 100,
+        "bulk_price_5ltr": 450,
+        "bulk_price_100gms": null,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "07a5813c-4bd3-48b8-b131-204f83f29ca7",
+        "product": "Hand Wash",
+        "uom": "500 ML",
+        "minimum_order": null,
+        "retail_price": 100,
+        "bulk_price_5ltr": 900,
+        "bulk_price_100gms": null,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "981324c2-8e92-4d70-b8ee-30600f784a9e",
+        "product": "Liquid Detergent",
+        "uom": "1 Ltr",
+        "minimum_order": null,
+        "retail_price": 100,
+        "bulk_price_5ltr": 450,
+        "bulk_price_100gms": null,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "730dc69d-4de0-4d63-ada3-05d5cead9f8f",
+        "product": "Phenyl",
+        "uom": "1 Ltr",
+        "minimum_order": null,
+        "retail_price": 60,
+        "bulk_price_5ltr": 250,
+        "bulk_price_100gms": null,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "062bf31d-ac85-4444-b4b4-9099873177a3",
+        "product": "Rose Water",
+        "uom": "1 Ltr",
+        "minimum_order": null,
+        "retail_price": 60,
+        "bulk_price_5ltr": 250,
+        "bulk_price_100gms": null,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "5fce994f-5744-4cfb-81df-2f57ea60331e",
+        "product": "Toilet Cleaner",
+        "uom": "1 Ltr",
+        "minimum_order": null,
+        "retail_price": 100,
+        "bulk_price_5ltr": 450,
+        "bulk_price_100gms": null,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "71f5ded6-b89f-49f5-8e76-faf1a983d874",
+        "product": "Vaseline",
+        "uom": "25 Gms",
+        "minimum_order": null,
+        "retail_price": 25,
+        "bulk_price_5ltr": null,
+        "bulk_price_100gms": 90,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "dd361ef1-0673-4c1e-b35f-65682017de96",
+        "product": "Zandu Balm",
+        "uom": "25 Gms",
+        "minimum_order": null,
+        "retail_price": 80,
+        "bulk_price_5ltr": null,
+        "bulk_price_100gms": 300,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "cbe0a146-c232-4f3d-a562-d050794dada9",
+        "product": "Soap Oil",
+        "uom": null,
+        "minimum_order": null,
+        "retail_price": 60,
+        "bulk_price_5ltr": null,
+        "bulk_price_100gms": null,
+        "created_at": "2026-08-28 13:24:41.037741+00",
+        "updated_at": "2026-08-28 13:24:41.037741+00"
+      },
+      {
+        "id": "5d4e20cc-3669-4dce-83c6-c1b57c385b35",
+        "product": "Hand Wash",
+        "uom": "1 Ltr",
+        "minimum_order": null,
+        "retail_price": 200,
+        "bulk_price_5ltr": 900,
+        "bulk_price_100gms": null,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-09-06 22:22:26.314564+00"
+      }
+    ],
+    "formulations": [
+      {
+        "id": "7a1c0695-0982-4a59-b5f0-4163d5529506",
+        "name": "Acid",
+        "slug": "acid",
+        "category": "Industrial Cleaners",
+        "description": "General purpose acid cleaner for heavy-duty cleaning",
+        "base_yield": 10,
+        "total_quantity": null,
+        "ingredients": [
+          {
+            "particulars": "Acid",
+            "qty": 10,
+            "slNo": 1,
+            "uom": "LTR"
+          }
+        ],
+        "cost_per_500ml_bottle": null,
+        "cost_per_1l_bottle": 6,
+        "cost_per_5l_bottle": 35,
+        "method_of_preparation": [
+          "Carefully add Acid to a acid-resistant vessel",
+          "Add color for identification",
+          "Mix gently",
+          "Store in acid-resistant containers"
+        ],
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "79caa7f3-7e96-4789-a37f-f7e345875b2d",
+        "name": "Pain Relief Balm",
+        "slug": "pain-relief-balm",
+        "category": "Personal Care",
+        "description": "Herbal pain relief balm similar to Zandu Balm",
+        "base_yield": 0.25,
+        "total_quantity": null,
+        "ingredients": [
+          {
+            "particulars": "Balm Pack",
+            "qty": 0.25,
+            "slNo": 1,
+            "uom": "KGS"
+          }
+        ],
+        "cost_per_500ml_bottle": 15,
+        "cost_per_1l_bottle": null,
+        "cost_per_5l_bottle": null,
+        "method_of_preparation": [
+          "Melt petroleum jelly gently",
+          "Add menthol and camphor",
+          "Add essential oils",
+          "Mix thoroughly while cooling",
+          "Pour into containers before setting"
+        ],
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "f877e5f2-a826-468e-8ba7-b533fd3fc2a2",
+        "name": "Floor Cleaning Liquid",
+        "slug": "floor-cleaning-liquid",
+        "category": "Household Cleaners",
+        "description": "All-purpose floor cleaner with pleasant fragrance",
+        "base_yield": 10,
+        "total_quantity": null,
+        "ingredients": [
+          {
+            "particulars": "RO Water",
+            "qty": 8.5,
+            "slNo": 1,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "BKC",
+            "qty": 0.5,
+            "slNo": 2,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "SLES",
+            "qty": 1,
+            "slNo": 3,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Color",
+            "qty": 0.05,
+            "slNo": 4,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "Perfume",
+            "qty": 0.05,
+            "slNo": 5,
+            "uom": "LTR"
+          }
+        ],
+        "cost_per_500ml_bottle": null,
+        "cost_per_1l_bottle": 16,
+        "cost_per_5l_bottle": 35,
+        "method_of_preparation": [
+          "Mix water and BKC",
+          "Add SLES for cleaning action",
+          "Add color for appeal",
+          "Add perfume for fragrance",
+          "Mix thoroughly"
+        ],
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-09-01 00:44:30.733785+00"
+      },
+      {
+        "id": "667662e4-7bcb-4c2c-8012-1034b71915b3",
+        "name": "Copper Cleaning Liquid",
+        "slug": "copper-cleaning-liquid",
+        "category": "Metal Cleaners",
+        "description": "Effective formulation for cleaning copper surfaces, removes tarnish and restores shine.",
+        "base_yield": 10,
+        "total_quantity": 10,
+        "ingredients": [
+          {
+            "particulars": "RO Water",
+            "qty": 7,
+            "slNo": 1,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Citric Acid",
+            "qty": 0.75,
+            "slNo": 2,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Salt",
+            "qty": 0.75,
+            "slNo": 3,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "SLES",
+            "qty": 3,
+            "slNo": 4,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Color",
+            "qty": 0.05,
+            "slNo": 5,
+            "uom": "LTR"
+          }
+        ],
+        "cost_per_500ml_bottle": 9.5,
+        "cost_per_1l_bottle": null,
+        "cost_per_5l_bottle": null,
+        "method_of_preparation": [
+          "Add water to a clean mixing vessel",
+          "Slowly Citric Acid to the water and mix well",
+          "Add Salt and continue stirring until fully dissolved",
+          "Add SLES to thicken the liquid",
+          "Add Color to the solution and stir well",
+          "Add perfume as required for fragrance",
+          "Mix the solution thoroughly until uniform consistency is achieved",
+          "Let the liquid settle and filter if necessary",
+          "Fill into 500 ml or 1 L bottles using clean equipment",
+          "Store in a cool, dry place away from sunlight"
+        ],
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-09-01 00:42:39.195819+00"
+      },
+      {
+        "id": "2bf4e9ac-80f8-41f9-a6ab-482dcea76b53",
+        "name": "Liquid Detergent",
+        "slug": "liquid-detergent",
+        "category": "Laundry Care",
+        "description": "Concentrated liquid detergent for machine wash",
+        "base_yield": 10,
+        "total_quantity": null,
+        "ingredients": [
+          {
+            "particulars": "RO Water",
+            "qty": 8.5,
+            "slNo": 1,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "Acid Slurry",
+            "qty": 1.25,
+            "slNo": 2,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Caustic Soda",
+            "qty": 0.025,
+            "slNo": 3,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "SLES",
+            "qty": 0.4,
+            "slNo": 4,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Alphox 200",
+            "qty": 0.04,
+            "slNo": 5,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "Citric Acid",
+            "qty": 0.05,
+            "slNo": 6,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "Tinopal",
+            "qty": 0.005,
+            "slNo": 7,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Sodium Benzoate",
+            "qty": 0.005,
+            "slNo": 8,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Color",
+            "qty": 0.03,
+            "slNo": 9,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "Perfume",
+            "qty": 0.04,
+            "slNo": 10,
+            "uom": "LTR"
+          }
+        ],
+        "cost_per_500ml_bottle": null,
+        "cost_per_1l_bottle": 19,
+        "cost_per_5l_bottle": 21,
+        "method_of_preparation": [
+          "Take RO Water — 8.5 L",
+          "Prepare Caustic Soda Solution",
+          "Add Acid Slurry (LABSA) slowly to the water",
+          "Neutralize the Acid Slurry with Caustic Lye",
+          "Add SLES",
+          "Add Alphox200",
+          "Add Citric Acid",
+          "Add Tinopal",
+          "Dissolve Sodium Benzoate in water then add",
+          "Add Color",
+          "Add Perfume"
+        ],
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-09-01 00:54:25.250112+00"
+      },
+      {
+        "id": "2af4c524-b46d-4c38-aaaa-e71a9335aedc",
+        "name": "Rose Water",
+        "slug": "rose-water",
+        "category": "Personal Care",
+        "description": "Pure rose water for skincare and aromatherapy",
+        "base_yield": 5,
+        "total_quantity": null,
+        "ingredients": [
+          {
+            "particulars": "Rose Extract",
+            "qty": 0.025,
+            "slNo": 1,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "RO Water",
+            "qty": 5,
+            "slNo": 2,
+            "uom": "LTR"
+          }
+        ],
+        "cost_per_500ml_bottle": null,
+        "cost_per_1l_bottle": 6,
+        "cost_per_5l_bottle": null,
+        "method_of_preparation": [
+          "Take distilled water",
+          "Add rose extract",
+          "Add preservative",
+          "Mix gently",
+          "Filter and bottle"
+        ],
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "a2cee409-7713-440c-a76c-7de74c3f3784",
+        "name": "White Petroleum Jelly",
+        "slug": "white-petroleum-jelly",
+        "category": "Personal Care",
+        "description": "Pure white petroleum jelly similar to Vaseline",
+        "base_yield": 0.25,
+        "total_quantity": null,
+        "ingredients": [
+          {
+            "particulars": "White Petroleum Jelly Base",
+            "qty": 0.25,
+            "slNo": 1,
+            "uom": "KGS"
+          }
+        ],
+        "cost_per_500ml_bottle": 15,
+        "cost_per_1l_bottle": null,
+        "cost_per_5l_bottle": null,
+        "method_of_preparation": [
+          "Melt petroleum jelly base gently",
+          "Add vitamin E for nourishment",
+          "Add antioxidant for preservation",
+          "Mix thoroughly",
+          "Pour into sterile containers"
+        ],
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "7b3451b8-9530-4b98-afe1-a7c3f5631591",
+        "name": "Dish Wash Liquid",
+        "slug": "dish-wash-liquid",
+        "category": "Kitchen Cleaners",
+        "description": "Effective dishwashing liquid with grease cutting formula",
+        "base_yield": 10,
+        "total_quantity": null,
+        "ingredients": [
+          {
+            "particulars": "RO Water",
+            "qty": 8.5,
+            "slNo": 1,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "Acid Slurry",
+            "qty": 0.8,
+            "slNo": 2,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "SLES",
+            "qty": 0.8,
+            "slNo": 3,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "AOS",
+            "qty": 0.2,
+            "slNo": 4,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Caustic Soda",
+            "qty": 0.16,
+            "slNo": 5,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Citric Acid",
+            "qty": 0.01,
+            "slNo": 6,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Sodium Benzoate",
+            "qty": 0.002,
+            "slNo": 7,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Salt",
+            "qty": 0.15,
+            "slNo": 8,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Color",
+            "qty": 0.02,
+            "slNo": 9,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "Perfume",
+            "qty": 0.03,
+            "slNo": 10,
+            "uom": "LTR"
+          }
+        ],
+        "cost_per_500ml_bottle": 9.5,
+        "cost_per_1l_bottle": null,
+        "cost_per_5l_bottle": null,
+        "method_of_preparation": [
+          "Heat water to 40°C in main mixing vessel",
+          "Add Acid Slurry slowly while mixing",
+          "Add SLES gradually to avoid excessive foaming",
+          "Add AOS for enhanced cleaning power",
+          "Add caustic soda to maintain alkalinity",
+          "Add citric acid to balance pH",
+          "Add preservative (sodium benzoate)",
+          "Add salt to achieve desired viscosity",
+          "Add color for product appeal",
+          "Add perfume for pleasant fragrance",
+          "Mix thoroughly for uniform consistency"
+        ],
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-09-02 20:38:46.627282+00"
+      },
+      {
+        "id": "99768baa-f98a-40fb-a881-864be099f4c7",
+        "name": "Phenyl",
+        "slug": "phenyl",
+        "category": "Household Cleaners",
+        "description": "Multi-surface phenyl cleaning formulation with excellent disinfecting properties",
+        "base_yield": 10,
+        "total_quantity": null,
+        "ingredients": [
+          {
+            "particulars": "RO Water",
+            "qty": 10,
+            "slNo": 1,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Phenyl Concentrate",
+            "qty": 1,
+            "slNo": 2,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "Color",
+            "qty": 0.03,
+            "slNo": 3,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "Jasmine Perfume",
+            "qty": 0.03,
+            "slNo": 4,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "Alphox 200",
+            "qty": 0.03,
+            "slNo": 5,
+            "uom": "LTR"
+          }
+        ],
+        "cost_per_500ml_bottle": null,
+        "cost_per_1l_bottle": 6,
+        "cost_per_5l_bottle": 35,
+        "method_of_preparation": [
+          "Take clean water in mixing tank",
+          "Add phenyl concentrate slowly while stirring",
+          "Add color for product appeal",
+          "Add perfume for pleasant fragrance",
+          "Mix thoroughly for uniform consistency",
+          "Check pH level (should be around 9-10)",
+          "Filter if necessary",
+          "Fill in bottles"
+        ],
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-09-01 00:46:13.715833+00"
+      },
+      {
+        "id": "7ef63baf-6d14-4650-b55c-a3c5d86aeab8",
+        "name": "Hand Wash Liquid",
+        "slug": "hand-wash-liquid",
+        "category": "Personal Care",
+        "description": "Gentle hand washing liquid with moisturizing properties",
+        "base_yield": 10,
+        "total_quantity": null,
+        "ingredients": [
+          {
+            "particulars": "RO Water",
+            "qty": 10,
+            "slNo": 1,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "Handwash Base - Pearl",
+            "qty": 1,
+            "slNo": 2,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "SLES",
+            "qty": 1,
+            "slNo": 3,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Glycerin",
+            "qty": 0.1,
+            "slNo": 4,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "Color",
+            "qty": 0.03,
+            "slNo": 5,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "Perfume",
+            "qty": 0.03,
+            "slNo": 6,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Salt",
+            "qty": 1,
+            "slNo": 7,
+            "uom": "LTR"
+          }
+        ],
+        "cost_per_500ml_bottle": 14,
+        "cost_per_1l_bottle": 6,
+        "cost_per_5l_bottle": null,
+        "method_of_preparation": [
+          "RO Water → Pearl Base → SLES 28% → Glycerin → Colour → Perfume → Salt solution → Final water adjustment",
+          "Heat water to 40°C",
+          "Add SLES slowly while mixing",
+          "Add salt to achieve viscosity",
+          "Add glycerin for moisturizing",
+          "Add color and perfume",
+          "Mix thoroughly"
+        ],
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-09-01 00:44:52.267241+00"
+      },
+      {
+        "id": "ad4a4081-ef38-4846-bacb-c3725b81758e",
+        "name": "Toilet Cleaner",
+        "slug": "toilet-cleaner",
+        "category": "Bathroom Cleaners",
+        "description": "Powerful toilet cleaning formulation with acid-based formula",
+        "base_yield": 10,
+        "total_quantity": null,
+        "ingredients": [
+          {
+            "particulars": "RO Water",
+            "qty": 8,
+            "slNo": 1,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "Color",
+            "qty": 0.001,
+            "slNo": 2,
+            "uom": "LTR"
+          },
+          {
+            "particulars": "Acid Thickener",
+            "qty": 0.25,
+            "slNo": 3,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Acid",
+            "qty": 2,
+            "slNo": 4,
+            "uom": "LTR"
+          }
+        ],
+        "cost_per_500ml_bottle": null,
+        "cost_per_1l_bottle": 19,
+        "cost_per_5l_bottle": 35,
+        "method_of_preparation": [
+          "Start RO water in a suitable mixing container.",
+          "Add color to the water and stir thoroughly to ensure uniform dispersion.",
+          "Gradually add Acid Thickener to the colored water while stirring continuously. Mix until the solution achieves a consistent viscosity.",
+          "Carefully add Acid to the mixture. Stir slowly and continuously to blend the acid evenly into the solution.",
+          "If desired, add perfume at this stage to enhance the fragrance of the final product.",
+          "Mix the entire solution thoroughly to ensure all ingredients are well combined.",
+          "Transfer the finished toilet cleaner into acid-resistant containers and store in a cool, dry place."
+        ],
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-09-01 00:46:40.194681+00"
+      },
+      {
+        "id": "010f73c9-f8ea-4318-89ea-03238629dcfe",
+        "name": "Soap Oil",
+        "slug": "soap-oil",
+        "category": "Household Cleaners",
+        "description": null,
+        "base_yield": 10,
+        "total_quantity": null,
+        "ingredients": [
+          {
+            "particulars": "RO Water",
+            "qty": 8.8,
+            "slNo": 1,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Acid Slurry",
+            "qty": 0.5,
+            "slNo": 2,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Caustic Soda",
+            "qty": 0.1,
+            "slNo": 3,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "SLS Powder",
+            "qty": 0.15,
+            "slNo": 4,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Soda Ash (Sodium Carbonate)",
+            "qty": 0.2,
+            "slNo": 5,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "TSP (Trisodium Phosphate)",
+            "qty": 0.1,
+            "slNo": 6,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Urea",
+            "qty": 0.1,
+            "slNo": 7,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Salt",
+            "qty": 0.1,
+            "slNo": 8,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Color",
+            "qty": 0.01,
+            "slNo": 9,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "Perfume",
+            "qty": 0.02,
+            "slNo": 10,
+            "uom": "KGS"
+          }
+        ],
+        "cost_per_500ml_bottle": null,
+        "cost_per_1l_bottle": null,
+        "cost_per_5l_bottle": null,
+        "method_of_preparation": [
+          "Take 7,000 g water in a clean mixing vessel.",
+          "Slowly add 500 g LABSA 90% while stirring continuously.",
+          "In a separate container, dissolve 56 g Caustic Soda 99% flakes in about 500–600 g water. Allow the solution to cool.",
+          "Slowly add the caustic solution to the LABSA mixture while stirring.",
+          "Check the pH and bring it to approximately 7–8. Add the caustic solution gradually.",
+          "Dissolve 200 g Washing Soda separately in water and add to the main batch.",
+          "Dissolve 100 g TSP separately and add while mixing.",
+          "Dissolve 100 g Urea separately and add to the batch.",
+          "In another container, gradually dissolve 150 g SLS Powder in water. Add slowly to the main batch with gentle stirring.",
+          "Add the remaining water and mix thoroughly.",
+          "Dissolve 100 g Salt in water and add gradually. Check the thickness; do not add all the salt if the desired thickness is already reached.",
+          "Add 10 g Colour and mix uniformly.",
+          "Add 20 g Perfume last, mix gently, and allow the finished Soap Oil to rest for 12–24 hours. Check the final pH and thickness before packing."
+        ],
+        "created_at": "2026-09-03 22:32:37.856418+00",
+        "updated_at": "2026-09-03 22:38:07.752387+00"
+      },
+      {
+        "id": "0d793d56-f62d-46ce-bfc1-86cbeed6feda",
+        "name": "Phenyl Compound",
+        "slug": "phenyl-compound",
+        "category": "Household Cleaners",
+        "description": "Concentrated pine oil based phenyl compound",
+        "base_yield": 1,
+        "total_quantity": null,
+        "ingredients": [
+          {
+            "particulars": "Pine Oil",
+            "qty": 0.6,
+            "slNo": 1,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "TRO (Turkey Red Oil)",
+            "qty": 0.25,
+            "slNo": 2,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "SLES (Sodium Lauryl Ether Sulfate)",
+            "qty": 0.13,
+            "slNo": 3,
+            "uom": "KGS"
+          },
+          {
+            "particulars": "SLS Powder",
+            "qty": 0.02,
+            "slNo": 4,
+            "uom": "KGS"
+          }
+        ],
+        "cost_per_500ml_bottle": 0,
+        "cost_per_1l_bottle": 8,
+        "cost_per_5l_bottle": 0,
+        "method_of_preparation": [
+          "Take Pine Oil in a clean and dry vessel",
+          "Add TRO (Turkey Red Oil) slowly and mix thoroughly",
+          "Add SLS Powder gradually while stirring continuously",
+          "Add SLES (Sodium Lauryl Ether Sulfate) slowly and mix well",
+          "Continue mixing until the compound becomes completely uniform",
+          "Allow the compound to rest for 12–24 hours and check stability"
+        ],
+        "created_at": "2026-09-04 00:51:00.974778+00",
+        "updated_at": "2026-09-04 02:30:47.775577+00"
+      }
+    ],
+    "settings": [
+      {
+        "id": "8d1b0029-69b3-4e64-a591-f959d3233f6c",
+        "user_id": null,
+        "setting_type": "storefront",
+        "setting_data": {
+          "address": "FLAT NO - 202, RK RESIDENCY\nHARITHA ROYAL CITY COLONY\nRAVALKOLE, MEDCHAL - 501401",
+          "benefits": [
+            {
+              "icon": "truck",
+              "subtitle": "Across India",
+              "title": "Fast Delivery"
+            },
+            {
+              "icon": "shield",
+              "subtitle": "Safe & Reliable",
+              "title": "Quality Tested"
+            },
+            {
+              "icon": "leaf",
+              "subtitle": "Gentle Formulas",
+              "title": "Skin Friendly"
+            },
+            {
+              "icon": "cart",
+              "subtitle": "Hassle Free",
+              "title": "Guest Checkout"
+            }
+          ],
+          "businessName": "UltraShine",
+          "categories": [
+            {
+              "imageSlug": "floor-cleaner",
+              "productSlugs": [
+                "floor-cleaner",
+                "toilet-cleaner",
+                "phenyl"
+              ],
+              "subtitle": "Floor Cleaner · Toilet Cleaner · Phenyl",
+              "theme": "blue",
+              "title": "Household Cleaning"
+            },
+            {
+              "imageSlug": "dish-wash",
+              "productSlugs": [
+                "dish-wash",
+                "soap-oil"
+              ],
+              "subtitle": "Dish Wash · Soap Oil · Kitchen Cleaning",
+              "theme": "green",
+              "title": "Kitchen Care"
+            },
+            {
+              "imageSlug": "liquid-detergent",
+              "productSlugs": [
+                "liquid-detergent",
+                "detergent-powder"
+              ],
+              "subtitle": "Liquid Detergent · Detergent Powder",
+              "theme": "pink",
+              "title": "Laundry Care"
+            },
+            {
+              "imageSlug": "hand-wash",
+              "productSlugs": [
+                "hand-wash",
+                "vaseline",
+                "zandu-balm",
+                "rose-water"
+              ],
+              "subtitle": "Hand Wash · Vaseline · Balm · Rose Water",
+              "theme": "peach",
+              "title": "Personal Care"
+            },
+            {
+              "imageSlug": "copper-cleaning-liquid",
+              "productSlugs": [
+                "copper-cleaning-liquid",
+                "acid"
+              ],
+              "subtitle": "Copper Cleaner · Acid Cleaner",
+              "theme": "purple",
+              "title": "Specialty Care"
+            }
+          ],
+          "email": "info@shinesparkle.com\nsupport@shinesparkle.com",
+          "featuredSlugs": [
+            "floor-cleaner",
+            "dish-wash",
+            "copper-cleaning-liquid",
+            "hand-wash"
+          ],
+          "freeShippingAbove": 999,
+          "gstNumber": "",
+          "heroDescription": "High quality cleaning & personal care products made for modern homes — effective, affordable and reliable.",
+          "heroEyebrow": "A CLEANER • HEALTHIER • HAPPIER HOME",
+          "heroTitle": "CLEAN HOME",
+          "heroTitleAccent": "FRESH EVERY DAY",
+          "phone": "+91 98500 60 6000\n+91 70755 65500",
+          "shippingFee": 60,
+          "storeName": "UltraShine",
+          "upiId": "urbanshine@upi",
+          "upiPayeeName": "UltraShine",
+          "whyUs": [
+            {
+              "description": "Every product is tested for safe & effective use.",
+              "icon": "shield",
+              "theme": "green",
+              "title": "Quality You Can Trust"
+            },
+            {
+              "description": "Practical solutions for modern living.",
+              "icon": "sparkles",
+              "theme": "blue",
+              "title": "Made for Everyday Homes"
+            },
+            {
+              "description": "Great quality without unnecessary premium.",
+              "icon": "check",
+              "theme": "amber",
+              "title": "Honest Pricing"
+            },
+            {
+              "description": "Simple shopping with guest checkout.",
+              "icon": "cart",
+              "theme": "pink",
+              "title": "Easy Ordering"
+            }
+          ]
+        },
+        "created_at": "2026-09-09 02:05:56.624819+00",
+        "updated_at": "2026-09-09 02:05:56.624819+00"
+      }
+    ],
+    "chemical_prices": [
+      {
+        "id": "1f31f9bb-3f61-4634-b019-008e94bccf5b",
+        "chemical": "Acid",
+        "rate": 20,
+        "uom": "LTR",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "0b571950-4b71-4a8b-9254-7f88c17a35de",
+        "chemical": "Acid Thickener",
+        "rate": 400,
+        "uom": "KG",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "fff3b9e9-195d-480a-82e3-10a0fe8692e1",
+        "chemical": "Alphox 200",
+        "rate": 240,
+        "uom": "LTR",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "fdcc19b7-7f75-415d-bf22-7adb03ff3866",
+        "chemical": "AOS (Alpha Olefin Sulphonate)",
+        "rate": 250,
+        "uom": "KG",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "817c9de5-61e6-42c6-811e-4d89d435919f",
+        "chemical": "Balm Pack",
+        "rate": 880,
+        "uom": "NOS",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "f172e95f-6643-4f16-8944-3c15644231ef",
+        "chemical": "BKC (Benzalkonium Chloride)",
+        "rate": 150,
+        "uom": "LTR",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "aed248b6-2e45-4ec0-b916-0b6c0bdd6196",
+        "chemical": "Caustic Soda",
+        "rate": 80,
+        "uom": "KG",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "90f445b5-7cea-411b-bcd9-793471c3d2a6",
+        "chemical": "Citric Acid",
+        "rate": 150,
+        "uom": "KG",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "0fee1c4f-d354-423d-adf9-3d9878aba28e",
+        "chemical": "Color",
+        "rate": 400,
+        "uom": "LTR",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "9416caaa-f023-4d94-b7d7-026017294b94",
+        "chemical": "Crystals",
+        "rate": 80,
+        "uom": "KG",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "6878d39b-0082-4795-af60-452629fabfe0",
+        "chemical": "Glycerin",
+        "rate": 200,
+        "uom": "LTR",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "401ebb8f-9339-478c-b34a-c3a8117f9f44",
+        "chemical": "Handwash Base - Pearl",
+        "rate": 200,
+        "uom": "KG",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "c5047159-a222-44fc-b596-745672c9d72d",
+        "chemical": "Jasmine Perfume",
+        "rate": 1000,
+        "uom": "LTR",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "b4738307-ff36-4a19-bbf8-af5f1327647a",
+        "chemical": "Perfume",
+        "rate": 1000,
+        "uom": "LTR",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "82dcb386-8839-41a8-87fd-501068ddd92b",
+        "chemical": "RO Water",
+        "rate": 0.5,
+        "uom": "LTR",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "515a912d-1939-4785-9f62-2e7b736c19c2",
+        "chemical": "Robin Blue",
+        "rate": 400,
+        "uom": "KG",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "d3b50cff-3fb5-4cdb-8512-12e070cba6c8",
+        "chemical": "Rose Extract",
+        "rate": 1000,
+        "uom": "LTR",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "c1bebcb0-be6e-4719-adc3-bbe2c0b5b552",
+        "chemical": "Salt",
+        "rate": 30,
+        "uom": "KG",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "8df35b7f-553c-4032-bfd5-316691612641",
+        "chemical": "Soda Ash (Sodium Carbonate)",
+        "rate": 60,
+        "uom": "KG",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "bd591502-6145-4ed3-812f-2d171cbc2ba2",
+        "chemical": "Sodium Benzoate",
+        "rate": 280,
+        "uom": "KG",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "8597d583-6725-47d8-b662-94d8738780f4",
+        "chemical": "Sodium Sulphate",
+        "rate": 35,
+        "uom": "KG",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "efed7cd3-ce2d-4069-b731-3ec0da95be59",
+        "chemical": "Tinopal",
+        "rate": 220,
+        "uom": "KG",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "d8d2b9eb-e44e-47db-9792-9df50015ed6d",
+        "chemical": "White Petroleum Jelly Base",
+        "rate": 320,
+        "uom": "KG",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "0ae5ab66-372d-4d8c-bd96-e5dbe830c70f",
+        "chemical": "Phenyl Concentrate",
+        "rate": 200,
+        "uom": "LTR",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-09-01 15:09:31.16687+00"
+      },
+      {
+        "id": "74b028c8-ffaa-4a74-be47-b7af38b7512c",
+        "chemical": "Acid Slurry",
+        "rate": 250,
+        "uom": "KG",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-09-03 07:17:00.597336+00"
+      },
+      {
+        "id": "c86802ef-3215-42a5-a706-17567f8f11e8",
+        "chemical": "TSP (Trisodium Phosphate)",
+        "rate": 40,
+        "uom": "KG",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-09-03 10:47:12.981136+00"
+      },
+      {
+        "id": "a2ab846f-b56a-4815-af8a-6ab2cfed5b6f",
+        "chemical": "SLES (Sodium Lauryl Ether Sulfate)",
+        "rate": 120,
+        "uom": "KG",
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-09-03 10:47:25.503126+00"
+      },
+      {
+        "id": "dfd10175-c605-4444-8251-c79dd1543b94",
+        "chemical": "TRO (Turkey Red Oil)",
+        "rate": 200,
+        "uom": "KG",
+        "created_at": "2026-09-03 10:47:45.887374+00",
+        "updated_at": "2026-09-03 10:47:45.887374+00"
+      },
+      {
+        "id": "b25b22fd-f138-4fa8-85c6-e6295a06e6ea",
+        "chemical": "Pine Oil",
+        "rate": 250,
+        "uom": "KG",
+        "created_at": "2026-09-03 10:47:59.473687+00",
+        "updated_at": "2026-09-03 10:47:59.473687+00"
+      },
+      {
+        "id": "58d08fab-3004-4a4b-98cf-ab5fe7407821",
+        "chemical": "Urea",
+        "rate": 60,
+        "uom": "KG",
+        "created_at": "2026-09-03 10:48:16.926399+00",
+        "updated_at": "2026-09-03 10:48:16.926399+00"
+      },
+      {
+        "id": "e3e0556e-a1cf-438c-9158-368641ec046b",
+        "chemical": "SLS Powder",
+        "rate": 450,
+        "uom": "KG",
+        "created_at": "2026-09-03 22:32:59.878463+00",
+        "updated_at": "2026-09-04 08:00:43.632739+00"
+      }
+    ],
+    "customers": [
+      {
+        "id": "da4bad6e-6913-4ca6-8a9f-26cdb0e63462",
+        "user_id": "a58fcc80-ef76-4b45-94bd-e76b9dc9bffa",
+        "name": "Kala Packaging Industry",
+        "email": null,
+        "phone": "+91 9030354797",
+        "address": "Plot No: 55 & 60, Sy No. 53, Agro Processing Park, Bandamailaram (Village), Mulugu (Mandal), Siddipet (Dist), Telangana - 502 336",
+        "gst_no": "36AXCPK8376N2ZQ",
+        "created_at": "2026-06-07 06:44:58.35284+00",
+        "updated_at": "2026-06-07 06:44:58.35284+00"
+      },
+      {
+        "id": "3f1dccfa-7218-416d-a3d7-fe1975378943",
+        "user_id": "a58fcc80-ef76-4b45-94bd-e76b9dc9bffa",
+        "name": "Kick Bunk - Tirupati",
+        "email": null,
+        "phone": "+91 90007 99187",
+        "address": "Tirupati",
+        "gst_no": null,
+        "created_at": "2026-08-09 19:52:42.420946+00",
+        "updated_at": "2026-08-09 19:52:42.420946+00"
+      },
+      {
+        "id": "957b074c-f821-4990-bd18-99f5da3e3904",
+        "user_id": "a58fcc80-ef76-4b45-94bd-e76b9dc9bffa",
+        "name": "Dilip Kumar",
+        "email": null,
+        "phone": "+91 90007 99187",
+        "address": "Tirupati",
+        "gst_no": null,
+        "created_at": "2026-08-09 20:35:50.991565+00",
+        "updated_at": "2026-08-09 20:35:50.991565+00"
+      }
+    ],
+    "invoices": [
+      {
+        "id": "92add232-0c73-470f-b61d-d06b92194ef9",
+        "user_id": "a58fcc80-ef76-4b45-94bd-e76b9dc9bffa",
+        "invoice_number": "US-2026-INV-001",
+        "customer_id": "957b074c-f821-4990-bd18-99f5da3e3904",
+        "customer_name": "Dilip Kumar",
+        "customer_email": null,
+        "customer_phone": "+91 90007 99187",
+        "customer_address": "Tirupati",
+        "customer_gst_no": null,
+        "items": [
+          {
+            "amount": 18000,
+            "description": "Dish Wash - 1 Ltr",
+            "quantity": 300,
+            "rate": 60
+          },
+          {
+            "amount": 3000,
+            "description": "Phenyl - 1 Ltr",
+            "quantity": 50,
+            "rate": 60
+          },
+          {
+            "amount": 1000,
+            "description": "Toilet Cleaner - 1 Ltr",
+            "quantity": 10,
+            "rate": 100
+          },
+          {
+            "amount": 1000,
+            "description": "Floor Cleaning - 1 Ltr",
+            "quantity": 10,
+            "rate": 100
+          },
+          {
+            "amount": 1000,
+            "description": "Copper Cleaning - 1 Ltr",
+            "quantity": 5,
+            "rate": 200
+          }
+        ],
+        "subtotal": 24000,
+        "tax_rate": 0,
+        "tax_amount": 0,
+        "total_amount": 19200,
+        "amount_paid": 0,
+        "status": "Pending",
+        "invoice_date": "2026-08-28",
+        "notes": null,
+        "created_at": "2026-08-28 09:31:46.07614+00",
+        "updated_at": "2026-09-10 11:31:10.091941+00",
+        "discount": 20
+      }
+    ],
+    "store_products": [
+      {
+        "id": "3d3aea4c-acbe-446e-b74d-8f0ea60b9420",
+        "name": "Floor Cleaning Liquid",
+        "slug": "floor-cleaner",
+        "tagline": "Sparkling floors, fresh home",
+        "description": "A concentrated disinfectant floor cleaner that removes tough dirt and stains from tiles, marble and mosaic while leaving a long-lasting fresh fragrance.",
+        "features": [
+          "Kills germs and removes tough stains",
+          "Safe on tiles, marble and mosaic",
+          "Long-lasting fragrance",
+          "Highly concentrated - economical"
+        ],
+        "usage_instructions": "Mix one capful in 1 litre of water and mop the floor. No rinsing required.",
+        "category": "Home Care",
+        "uom": "1 Ltr",
+        "price": 100,
+        "mrp": 130,
+        "images": [],
+        "in_stock": true,
+        "sort_order": 4,
+        "created_at": "2026-09-05 04:39:08.013806+00",
+        "updated_at": "2026-09-05 04:39:08.013806+00"
+      },
+      {
+        "id": "b3f854ad-fc1e-47c6-bdcc-b7dba559aee2",
+        "name": "Liquid Detergent",
+        "slug": "liquid-detergent",
+        "tagline": "Bright clothes, every wash",
+        "description": "A low-foam liquid detergent suitable for both bucket and machine wash that lifts tough stains while protecting fabric colour and softness.",
+        "features": [
+          "Works in hard water",
+          "Suitable for machine and hand wash",
+          "Protects colour and fabric",
+          "Fresh fragrance that lasts"
+        ],
+        "usage_instructions": "Use one capful for a normal load. For tough stains, apply directly and leave for 5 minutes before washing.",
+        "category": "Laundry",
+        "uom": "1 Ltr",
+        "price": 100,
+        "mrp": 130,
+        "images": [],
+        "in_stock": true,
+        "sort_order": 6,
+        "created_at": "2026-09-05 04:39:08.013806+00",
+        "updated_at": "2026-09-05 04:39:08.013806+00"
+      },
+      {
+        "id": "4f76286a-9bf4-4b03-9540-2c66ebba5053",
+        "name": "Copper Cleaning Liquid",
+        "slug": "copper-cleaning-liquid",
+        "tagline": "Restores shine to copper & brass",
+        "description": "A gentle yet powerful liquid that removes tarnish, oxidation and water stains from copper, brass and bronze utensils, leaving a mirror-like shine without scratching the metal.",
+        "features": [
+          "Removes tarnish and black oxidation",
+          "Safe on copper, brass and bronze",
+          "Leaves a long-lasting protective shine",
+          "No harsh scrubbing needed"
+        ],
+        "usage_instructions": "Apply a small quantity on a soft cloth or sponge, rub gently over the surface, leave for 1-2 minutes and rinse with water. Wipe dry with a clean cloth.",
+        "category": "Kitchen Care",
+        "uom": "1 Ltr",
+        "price": 200,
+        "mrp": 240,
+        "images": [],
+        "in_stock": true,
+        "sort_order": 2,
+        "created_at": "2026-09-05 04:39:08.013806+00",
+        "updated_at": "2026-09-06 12:32:47.246092+00"
+      },
+      {
+        "id": "b65131a0-1f39-4c08-ab2e-dbd220cbd71a",
+        "name": "Petroleum Jelly",
+        "slug": "vaseline",
+        "tagline": "All-day moisture lock",
+        "description": "A pure white petroleum jelly that locks in moisture, heals dry cracked skin, chapped lips and rough heels.",
+        "features": [
+          "Locks in moisture for hours",
+          "Heals dry and cracked skin",
+          "Safe for lips, heels and elbows",
+          "No added fragrance"
+        ],
+        "usage_instructions": "Apply a thin layer on clean dry skin as often as needed.",
+        "category": "Personal Care",
+        "uom": "100 Gms",
+        "price": 100,
+        "mrp": 150,
+        "images": [],
+        "in_stock": true,
+        "sort_order": 13,
+        "created_at": "2026-09-05 04:39:08.013806+00",
+        "updated_at": "2026-09-06 14:37:26.199977+00"
+      },
+      {
+        "id": "a6dedb99-e037-43b8-9ab5-9addbf2c4f82",
+        "name": "Acid Cleaner",
+        "slug": "acid",
+        "tagline": "Deep clean for tough surfaces",
+        "description": "A strong cleaning acid for removing hard water scale, rust marks and heavy stains from bathroom tiles, sinks and toilets.",
+        "features": [
+          "Removes hard water scale and rust",
+          "Fast acting on heavy stains",
+          "Ideal for tiles, sinks and toilets",
+          "Use with care and gloves"
+        ],
+        "usage_instructions": "Wear gloves. Pour a small quantity on the stained area, leave for 2-3 minutes, scrub and rinse thoroughly with plenty of water. Keep away from children.",
+        "category": "Bathroom Care",
+        "uom": "1 Ltr",
+        "price": 50,
+        "mrp": 65,
+        "images": [],
+        "in_stock": true,
+        "sort_order": 1,
+        "created_at": "2026-09-05 04:39:08.013806+00",
+        "updated_at": "2026-09-06 11:08:01.164162+00"
+      },
+      {
+        "id": "38abfa41-4505-4375-8bd3-aaed984b9b3e",
+        "name": "Hand Wash",
+        "slug": "hand-wash",
+        "tagline": "Soft care, deep clean",
+        "description": "A mild pH-balanced hand wash enriched with moisturisers that removes 99.9% germs while keeping the skin soft and hydrated all day.",
+        "features": [
+          "Removes 99.9% of germs",
+          "Enriched with glycerine moisturisers",
+          "Rich lather, pleasant fragrance",
+          "Suitable for daily family use"
+        ],
+        "usage_instructions": "Take one pump on wet hands, lather for 20 seconds covering all areas and rinse with water.",
+        "category": "Personal Care",
+        "uom": "1 Ltr",
+        "price": 125,
+        "mrp": 150,
+        "images": [],
+        "in_stock": true,
+        "sort_order": 5,
+        "created_at": "2026-09-05 04:39:08.013806+00",
+        "updated_at": "2026-09-06 12:33:54.601939+00"
+      },
+      {
+        "id": "feb5ce98-1fff-467b-a9ce-34244bfd5a71",
+        "name": "Phenyl",
+        "slug": "phenyl",
+        "tagline": "Classic disinfectant freshness",
+        "description": "White phenyl concentrate that disinfects floors, drains and bathrooms while leaving the traditional clean fragrance in every corner.",
+        "features": [
+          "Strong disinfectant action",
+          "Ideal for floors, drains and bathrooms",
+          "Economical concentrate",
+          "Traditional fresh fragrance"
+        ],
+        "usage_instructions": "Mix 2 capfuls in 1 litre of water and mop or pour into drains as required.",
+        "category": "Home Care",
+        "uom": "1 Ltr",
+        "price": 60,
+        "mrp": 80,
+        "images": [],
+        "in_stock": true,
+        "sort_order": 7,
+        "created_at": "2026-09-05 04:39:08.013806+00",
+        "updated_at": "2026-09-06 12:34:43.403002+00"
+      },
+      {
+        "id": "81831981-81e4-40ca-ac26-b60851b8a433",
+        "name": "Soap Oil",
+        "slug": "soap-oil",
+        "tagline": "Concentrated cleaning base",
+        "description": "A rich soap oil concentrate used for making liquid soaps and for general cleaning, giving thick lather with a very small quantity.",
+        "features": [
+          "Highly concentrated formula",
+          "Thick, rich lather",
+          "Multipurpose cleaning base",
+          "Economical in use"
+        ],
+        "usage_instructions": "Dilute with water as required for your application, mix well and use.",
+        "category": "Kitchen Care",
+        "uom": "1 Ltr",
+        "price": 60,
+        "mrp": 75,
+        "images": [],
+        "in_stock": true,
+        "sort_order": 8,
+        "created_at": "2026-09-05 04:39:08.013806+00",
+        "updated_at": "2026-09-06 12:35:04.454218+00"
+      },
+      {
+        "id": "a1940a9b-73ca-471c-8fae-2fbbba3dbd22",
+        "name": "Toilet Cleaner",
+        "slug": "toilet-cleaner",
+        "tagline": "Tough on stains, easy on you",
+        "description": "A thick acidic gel that clings to the bowl surface, dissolving hard water stains, limescale and yellow deposits while killing germs.",
+        "features": [
+          "Dissolves hard water and limescale stains",
+          "Thick gel clings to surfaces",
+          "Kills 99.9% germs",
+          "Fresh long-lasting fragrance"
+        ],
+        "usage_instructions": "Squeeze around the rim of the toilet bowl, leave for 10 minutes, scrub with a brush and flush.",
+        "category": "Bathroom Care",
+        "uom": "1 Ltr",
+        "price": 100,
+        "mrp": 130,
+        "images": [],
+        "in_stock": true,
+        "sort_order": 9,
+        "created_at": "2026-09-05 04:39:08.013806+00",
+        "updated_at": "2026-09-06 12:35:24.836707+00"
+      },
+      {
+        "id": "d3e340d9-4fe3-428f-9094-37806e7bfc2f",
+        "name": "Pain Relief Balm",
+        "slug": "zandu-balm",
+        "tagline": "Fast relief, herbal comfort",
+        "description": "An ayurvedic balm with menthol and herbal oils that gives quick relief from headache, cold, body ache and muscle stiffness.",
+        "features": [
+          "Quick relief from headache and body ache",
+          "Ayurvedic herbal formulation",
+          "Cooling menthol effect",
+          "Handy travel-friendly tin"
+        ],
+        "usage_instructions": "Massage gently on the forehead, nose or affected area 2-3 times a day. For external use only.",
+        "category": "Personal Care",
+        "uom": "25 Gms",
+        "price": 80,
+        "mrp": 95,
+        "images": [],
+        "in_stock": true,
+        "sort_order": 10,
+        "created_at": "2026-09-05 04:39:08.013806+00",
+        "updated_at": "2026-09-06 12:35:43.857095+00"
+      },
+      {
+        "id": "9f8df2ff-a223-4aeb-b328-8bffc5a75517",
+        "name": "Detergent Powder",
+        "slug": "detergent-powder",
+        "tagline": "Powerful stain removal",
+        "description": "A high-foam detergent powder with active enzymes that removes oil, mud and food stains from all types of washable fabrics.",
+        "features": [
+          "Active enzyme stain removal",
+          "Rich lather, less powder needed",
+          "Suitable for hand and machine wash",
+          "Keeps whites bright"
+        ],
+        "usage_instructions": "Dissolve 1 scoop in 5 litres of water, soak clothes for 15 minutes and wash as usual.",
+        "category": "Laundry",
+        "uom": "1 Kg",
+        "price": 150,
+        "mrp": 180,
+        "images": [],
+        "in_stock": true,
+        "sort_order": 11,
+        "created_at": "2026-09-05 04:39:08.013806+00",
+        "updated_at": "2026-09-06 12:36:09.063853+00"
+      },
+      {
+        "id": "da55a0dc-37ba-4fbf-a534-978325e7bda0",
+        "name": "Rose Water",
+        "slug": "rose-water",
+        "tagline": "Pure, refreshing rose mist",
+        "description": "Natural rose water that works as a skin toner, face mist and puja essential, refreshing the skin and reducing dullness.",
+        "features": [
+          "Natural skin toner and face mist",
+          "Refreshes and soothes the skin",
+          "No added colour",
+          "Multipurpose - beauty and puja use"
+        ],
+        "usage_instructions": "Spray on a clean face or apply with cotton twice a day. Store in a cool, dry place.",
+        "category": "Personal Care",
+        "uom": "1 Ltr",
+        "price": 60,
+        "mrp": 75,
+        "images": [],
+        "in_stock": true,
+        "sort_order": 12,
+        "created_at": "2026-09-05 04:39:08.013806+00",
+        "updated_at": "2026-09-06 12:36:36.353298+00"
+      },
+      {
+        "id": "59a25b5d-c694-4c2b-8940-63d5ea5437e5",
+        "name": "Dish Wash Liquid",
+        "slug": "dish-wash",
+        "tagline": "Cuts grease in one wipe",
+        "description": "Thick lemon-fresh dishwash gel that dissolves oil and food residue instantly, rinses clean without leaving any film and is gentle on hands.",
+        "features": [
+          "Powerful grease cutting formula",
+          "Fresh lemon fragrance",
+          "Rinses off easily, no residue",
+          "Gentle on hands"
+        ],
+        "usage_instructions": "Add 2-3 drops to a wet sponge or a mug of water. Clean the utensils and rinse thoroughly with water.",
+        "category": "Kitchen Care",
+        "uom": "1 Ltr",
+        "price": 200,
+        "mrp": 240,
+        "images": [],
+        "in_stock": true,
+        "sort_order": 3,
+        "created_at": "2026-09-05 04:39:08.013806+00",
+        "updated_at": "2026-09-06 14:35:20.83392+00"
+      }
+    ],
+    "packing_materials": [
+      {
+        "id": "f2cd6a39-dc06-4aac-be7a-bcbf5fb88042",
+        "product": "5 Ltrs Transparent Bottle",
+        "minimum_order": 0,
+        "retail_price": 21,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "8ea9a4bf-fe18-49a9-9fbc-5c5c11e0ee10",
+        "product": "5 Ltrs HDPE Can",
+        "minimum_order": 0,
+        "retail_price": 36,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "2a0daeb0-5228-41b4-8f2b-633be02012de",
+        "product": "Acid Bottles - 1 Ltr",
+        "minimum_order": 105,
+        "retail_price": 4.3,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "750e3229-6d46-4739-a56e-b7b9215bace6",
+        "product": "Colin Glass Cleaner Bottle - 500 ML",
+        "minimum_order": 0,
+        "retail_price": 16,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "a1d6281c-5eef-4c2a-b2c0-d61460bac0f3",
+        "product": "Dish Wash Bottles - 500 ML",
+        "minimum_order": 200,
+        "retail_price": 9.5,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "871f78b5-b9c9-4922-9ed8-681ddf67a462",
+        "product": "Floor Cleaner Bottle - 500 ML & 1 Ltr",
+        "minimum_order": 0,
+        "retail_price": 10,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "f989b7ee-5f65-46b0-9fef-b98451e7e37b",
+        "product": "Hand Wash with Pump Bottle - 500 ML",
+        "minimum_order": 200,
+        "retail_price": 14,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "331e0965-bbe5-4beb-87ce-4c21bfcdd12e",
+        "product": "Phenyl Bottles - 1 Ltr",
+        "minimum_order": 128,
+        "retail_price": 6.3,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "6f7e3196-7f73-4d77-a53c-417fe5e8fd97",
+        "product": "Toilet Cleaner Bottles - 1 Ltr",
+        "minimum_order": 180,
+        "retail_price": 18.5,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      },
+      {
+        "id": "2dc740b8-1d0d-4a32-ad12-2a44619c8830",
+        "product": "Zandu Balm & Vaseline Bottle - 25 Gms",
+        "minimum_order": 12,
+        "retail_price": 4.2,
+        "created_at": "2026-08-14 18:59:49.36381+00",
+        "updated_at": "2026-08-14 18:59:49.36381+00"
+      }
+    ],
+    "orders": [],
+    "_assets": []
+  }
+}
