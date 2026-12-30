@@ -80,8 +80,8 @@ const auth={
   getUser:async()=>({data:{user:session?.user??null},error:null}),
   signInWithPassword:async({email,password}:{email:string;password:string})=>{
     const saved=localStorage.getItem("us_local_admin");
-    const expected=saved?JSON.parse(saved):{email:"admin@urbanshine.local",password:"ChangeMe123!"};
-    if(email!==expected.email||password!==expected.password)return {data:null,error:{message:saved?"Invalid email or password":"Default local login: admin@urbanshine.local / ChangeMe123!"}};
+    const expected=saved?JSON.parse(saved):{email:"admin@aventrotech.com",password:"Qwerty@123456"};
+    if(email!==expected.email||password!==expected.password)return {data:null,error:{message:saved?"Invalid email or password":"Default local login: admin@aventrotech.com / Qwerty@123456"}};
     const user={id:"local-admin",email};session={access_token:"local-session",user};localStorage.setItem("us_local_session",JSON.stringify(session));listeners.forEach(l=>l("SIGNED_IN",session));return {data:{user,session},error:null};
   },
   signOut:async()=>{session=null;localStorage.removeItem("us_local_session");listeners.forEach(l=>l("SIGNED_OUT",null));return {error:null};}
