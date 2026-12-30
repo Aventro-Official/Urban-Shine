@@ -21,7 +21,7 @@ The browser application now routes the existing Supabase-style data calls to a l
 - Uploaded images and payment proofs are stored locally in the browser.
 - Use the local backup helpers in `src/lib/localBackup.ts` to export/import application table data as JSON.
 - Existing Lovable Cloud/Supabase records are NOT automatically copied. Import a verified export before relying on the local instance.
-- The initial local administrator login is `admin@urbanshine.local` / `ChangeMe123!`. Change this before using the local application; browser-only authentication is suitable for a trusted local workstation, not public multi-user hosting.
+- The demo local administrator login is configured in `src/integrations/local/client.ts` and displayed on the Login page. Browser-only authentication is suitable for a demo or trusted local workstation, not public multi-user hosting.
 - The Supabase SQL baseline is retained only for a future migration and is not used by the current runtime.
 
-This is an initial local-runtime bridge. Verify every workflow and complete a production build before treating the migration as finished.
+The runtime uses browser IndexedDB and local browser storage. Supabase and Lovable runtime dependencies have been removed. Verify all workflows and complete a production build before treating the migration as finished.
