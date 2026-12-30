@@ -13,8 +13,10 @@ import { useAuth } from "@/contexts/AuthContext";
 import { useToast } from "@/hooks/use-toast";
 
 const Login = () => {
-  const [email, setEmail] = useState("");
-  const [password, setPassword] = useState("");
+  const DEMO_EMAIL = "admin@aventrotech.com";
+  const DEMO_PASSWORD = "Qwerty@123456";
+  const [email, setEmail] = useState(DEMO_EMAIL);
+  const [password, setPassword] = useState(DEMO_PASSWORD);
   const [loading, setLoading] = useState(false);
 
   const { signIn } = useAuth();
@@ -91,7 +93,7 @@ const Login = () => {
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="admin@gmail.com"
+                placeholder={DEMO_EMAIL}
                 autoComplete="email"
                 required
                 className="h-11 border-slate-300 focus:border-blue-500 focus:ring-blue-500"
@@ -112,11 +114,17 @@ const Login = () => {
                 type="password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                placeholder="••••••••"
+                placeholder={DEMO_PASSWORD}
                 autoComplete="current-password"
                 required
                 className="h-11 border-slate-300 focus:border-blue-500 focus:ring-blue-500"
               />
+            </div>
+
+            <div className="rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-700">
+              <p className="font-semibold text-blue-800">Demo Login Credentials</p>
+              <p className="mt-1">Email: <span className="font-mono font-semibold">{DEMO_EMAIL}</span></p>
+              <p>Password: <span className="font-mono font-semibold">{DEMO_PASSWORD}</span></p>
             </div>
 
             {/* Sign In Button */}
