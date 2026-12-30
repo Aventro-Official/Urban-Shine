@@ -38,20 +38,20 @@ const CartPage = () => {
               {items.map((item) => (
                 <div
                   key={item.slug}
-                  className="bg-white border border-slate-200 rounded-2xl p-4 flex gap-4 items-center"
+                  className="bg-white border border-slate-200 rounded-2xl p-3 sm:p-4 flex flex-wrap sm:flex-nowrap gap-3 sm:gap-4 items-center"
                 >
                   <img
                     src={getProductImage(item.slug)}
                     alt={item.name}
                     loading="lazy"
-                    className="h-20 w-20 rounded-xl object-cover bg-slate-50"
+                    className="h-16 w-16 sm:h-20 sm:w-20 shrink-0 rounded-xl object-contain bg-slate-50"
                   />
-                  <div className="flex-1 min-w-0">
+                  <div className="min-w-0 flex-1 basis-[calc(100%-5rem)] sm:basis-auto">
                     <p className="font-semibold text-slate-900 truncate">{item.name}</p>
                     <p className="text-xs text-slate-500">{item.uom}</p>
                     <p className="text-sm font-bold text-slate-900 mt-1">₹{item.price}</p>
                   </div>
-                  <div className="flex items-center border border-slate-300 rounded-lg">
+                  <div className="ml-[4.75rem] sm:ml-0 flex shrink-0 items-center border border-slate-300 rounded-lg">
                     <button onClick={() => setQty(item.slug, item.qty - 1)} className="p-2" aria-label="Decrease">
                       <Minus className="h-3.5 w-3.5" />
                     </button>
